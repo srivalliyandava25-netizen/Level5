@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "TaskFlow Dashboard",
+      "description": "Build a project management dashboard"
+    },
+    {
+      "id": 2,
+      "name": "Portfolio Website",
+      "description": "Personal portfolio built with React"
+    },
+    {
+      "id": 3,
+      "name": "E-commerce App",
+      "description": "Online shopping platform"
+    }
+  ]
+}
